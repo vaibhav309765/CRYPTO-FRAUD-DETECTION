@@ -1,0 +1,39 @@
+{
+  "name": "blockchain-fraud-detection",
+  "version": "1.0.0",
+  "description": "Local blockchain network for crypto fraud detection",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "api": "ts-node src/api/server.ts",
+    "cli": "ts-node src/cli/index.ts",
+    "network": "ts-node src/main.ts",
+    "hardhat:node": "hardhat node --hostname 127.0.0.1",
+    "demo:evm": "ts-node scripts/hardhat-demo.ts"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1",
+    "crypto": "^1.0.1",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0",
+    "ws": "^8.13.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.2",
+    "@types/ws": "^8.5.4",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.28.6",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
